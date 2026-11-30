@@ -1,7 +1,0 @@
-/.gradle
-/captures/
-/local.properties
-.cxx/
-key.properties
-**/*.keystore
-**/*.jks

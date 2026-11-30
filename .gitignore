@@ -1,41 +1,15 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-*.ipa
-*.apk
-dump.xml
-
-# IntelliJ / Android Studio related
-*.iml
-*.ipr
-*.iws
-.idea/
-/build/
-
-# Android Gradle & local config
-/android/.gradle/
-/android/build/
-/android/app/build/
-/android/local.properties
-/android/captures/
-/android/.cxx/
-key.properties
-**/*.keystore
-**/*.jks
-
-# Xcode / iOS related
-**/DerivedData/
-xcuserdata
-**/xcuserdata/
 *.mode1v3
 *.mode2v3
 *.moved-aside
 *.pbxuser
 *.perspectivev3
+**/DerivedData/
+xcuserdata/
+**/xcuserdata/
 !default.mode1v3
 !default.mode2v3
 !default.pbxuser
 !default.perspectivev3
+build/
+*.ipa
+.DS_Store

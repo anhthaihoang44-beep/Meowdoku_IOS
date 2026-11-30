@@ -22,7 +22,7 @@ jobs:
           SIM_ID=$(xcrun simctl list devices available | awk -F '[()]' '/iPhone/ && !/unavailable/ {print $2; exit}')
           echo "Using Simulator UDID: $SIM_ID"
           xcodebuild test \
-            -project ios/CatQueens.xcodeproj \
+            -project CatQueens.xcodeproj \
             -scheme CatQueens \
             -destination "id=$SIM_ID" \
             CODE_SIGN_IDENTITY="" \
@@ -31,7 +31,7 @@ jobs:
       - name: Build Unsigned Release App for iOS
         run: |
           xcodebuild build \
-            -project ios/CatQueens.xcodeproj \
+            -project CatQueens.xcodeproj \
             -scheme CatQueens \
             -configuration Release \
             -sdk iphoneos \
